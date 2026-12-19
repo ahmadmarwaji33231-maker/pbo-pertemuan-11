@@ -1,0 +1,8 @@
+{
+    "name": "marwaji/pbo-pertemuan-11",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
